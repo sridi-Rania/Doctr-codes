@@ -1,0 +1,13 @@
+venv/bin/python3 doctr/references/recognition/train_pytorch.py parseq \
+    --train_path arab/train \
+    --val_path arab/val \
+    --vocab 'arabic' \
+    --epochs 10 \
+    --early-stop \
+    --batch_size 16 \
+    --lr 0.0001 \
+    --optim adam \
+    --workers 0 \
+    --font "font/AThuluth Regular.ttf , font/AeCortoba-wPVz.ttf , font/AgaCordobaV2QrtbBold-W0vV.ttf ,font/AgaRasheeqV2Rshyq-pqJy.ttf ,font/AligarhArabicFREEPERSONALUSE-Black.otf ,font/AligarhArabicFREEPERSONALUSE-Light.otf ,font/AligarhArabicFREEPERSONALUSE-Regular.otf ,font/AligarhArabicFREEPERSONALUSE-Thin.otf ,font/ayman24.ttf ,font/Bahij_Myriad_Arabic-Bold.ttf ,font/BelalBoldBold-BWrl8.ttf ,font/DejaVuSansCondensed-Bold.ttf ,font/DejaVuSansCondensed.ttf ,font/Hoba-GOwzg.ttf, font/LAXR.otf ,font/NAZANIN.TTF, font/TufuliArabicDEMO-Bold.otf , font/TufuliArabicDEMO-Regular.otf" \
+    --output_dir output \
+    --wb
